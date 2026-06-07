@@ -1,0 +1,6 @@
+{
+  "name": "VaultDesk",
+  "description": "A Student Knowledge Vault web application where students can organize their learning by workspaces, topics, code snippets, and structured notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "1f5d744e-5db0-4233-85f6-ae860c65ad4b",
+      "email": "kanigar@gmail.com",
+      "passwordHash": "5aa145fb70db40d5a771b0dee7eff1e4:3e753dcbaf6aa66f610bea7bde83c090b8e3c3088d54cab3c62cf6e9d0d75f01b39f3e5d2e97774cc00b215ec75c92eb874f3b27fc7b945963cda57d900e54dd",
+      "createdAt": "2026-06-07T12:41:28.304Z"
+    }
+  ],
+  "workspaces": [],
+  "topics": []
+}
